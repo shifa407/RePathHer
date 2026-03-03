@@ -1,0 +1,5 @@
+{
+  "name": "REPATH HER",
+  "description": "A career rebuilding platform for women with AI-powered pathfinding, legal resources, and community support.",
+  "requestFramePermissions": ["microphone"]
+}

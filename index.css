@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", serif;
+  --color-pink-50: #fff5f7;
+  --color-pink-100: #ffe4e9;
+  --color-pink-200: #ffccd5;
+  --color-pink-300: #ffb3c1;
+  --color-pink-400: #ff8fa3;
+  --color-pink-500: #ff758f;
+  --color-pink-600: #ff4d6d;
+  --color-pink-700: #c9184a;
+  --color-pink-800: #a4133c;
+  --color-pink-900: #800f2f;
+}
+
+body {
+  @apply bg-pink-50 text-slate-800 font-sans antialiased;
+}
+
+.glass {
+  @apply bg-white/80 backdrop-blur-lg border border-pink-100 shadow-lg;
+}
+
+.pink-gradient {
+  @apply bg-gradient-to-br from-pink-300 to-pink-500;
+}
+
+@keyframes marquee {
+  0% { transform: translateX(100%); }
+  100% { transform: translateX(-100%); }
+}
+
+.animate-marquee {
+  display: inline-block;
+  white-space: nowrap;
+  animation: marquee 30s linear infinite;
+}
+
